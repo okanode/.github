@@ -4,6 +4,7 @@
 
 **Open source skills and tools for AI coding agents: harness engineering, agents and tokens that last.**
 
+[![Website](https://img.shields.io/badge/Website-okanode.com-000000?style=flat-square)](https://www.okanode.com)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](https://opensource.org/licenses/MIT)
 
 </div>
