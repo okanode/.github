@@ -27,7 +27,7 @@ People run out of AI usage limits and never find out why. We build small, open t
 
 | Product | Description | Status |
 |:---|:---|:---|
-| [`Ocaum`](https://github.com/tostechbr/ocaum-mcp) | Real estate search for Brazil inside your AI assistant: one question searches listings from ZAP Imóveis, Viva Real, OLX and QuintoAndar. [ocaum.com](https://ocaum.com) | Live |
+| [`Ocaum`](https://github.com/okanode/ocaum-mcp) | Real estate search for Brazil inside your AI assistant: one question searches listings from ZAP Imóveis, Viva Real, OLX and QuintoAndar. [ocaum.com](https://ocaum.com) | Live |
 
 > Ocaum is a hosted service (remote MCP server): your searches go to its server, and you sign in with your email.
 
