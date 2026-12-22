@@ -21,7 +21,15 @@ People run out of AI usage limits and never find out why. We build small, open t
 |:---|:---|:---|:---|
 | [`harness-critic`](https://github.com/okanode/harness-critic) | Finds why your AI coding agent burns through your usage limit, with a short report, a chart and undoable suggestions. Works across 19 tools. | MIT | 🧪 v0 |
 
-> Our tools read only local numbers (names, sizes, token counts). They never send your data anywhere.
+> These tools read only local numbers (names, sizes, token counts). They never send your data anywhere.
+
+## Products
+
+| Product | Description | Status |
+|:---|:---|:---|
+| [`Ocaum`](https://github.com/tostechbr/ocaum-mcp) | Real estate search for Brazil inside your AI assistant: one question searches listings from ZAP Imóveis, Viva Real, OLX and QuintoAndar. [ocaum.com](https://ocaum.com) | Live |
+
+> Ocaum is a hosted service (remote MCP server): your searches go to its server, and you sign in with your email.
 
 ## Team
 
