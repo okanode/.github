@@ -21,7 +21,7 @@ People run out of AI usage limits and never find out why. We build small, open t
 |:---|:---|:---|:---|
 | [`harness-critic`](https://github.com/okanode/harness-critic) | Finds why your AI coding agent burns through your usage limit, with a short report, a chart and undoable suggestions. Tested with Claude Code and Codex; basic inventory for other tools. | MIT | 🧪 v0 |
 
-> These tools run on your machine and send nothing to us. What they find (names, sizes, counts) is seen by the AI app you already use, like everything else it reads.
+> These tools run on your machine and send nothing to us without your yes. What they find (names, sizes, counts) is seen by the AI app you already use, like everything else it reads.
 
 ## Products
 
